@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English with Mixlass - A1 Grammar</title>
+    <!-- Importing Poppins and Inter for a stylistic change -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fff7ed; /* Light orange background */
+            color: #1f2937; /* Dark gray text */
+        }
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 3rem;
+            background-color: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.1), 0 8px 15px -5px rgba(0, 0, 0, 0.04);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #c2410c; /* Dark orange */
+            line-height: 1.2;
+        }
+        .header h2 {
+            /* Applying Poppins font for this specific heading */
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 800; /* Extra bold for emphasis */
+            color: #f97316; /* Lighter orange */
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #f97316; /* Lighter orange */
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #fed7aa;
+            padding-bottom: 0.75rem;
+        }
+        .question {
+            margin-bottom: 2rem;
+        }
+        .question-text {
+            font-size: 1.125rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+        .text-input-container {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .text-input-container input {
+            padding: 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.75rem;
+            font-size: 1rem;
+            width: 200px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .text-input-container input:focus {
+            outline: none;
+            border-color: #f97316;
+            box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+        }
+        .buttons-container {
+            margin-top: 3rem;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        .btn {
+            padding: 1rem 3rem;
+            font-size: 1.125rem;
+            font-weight: 700;
+            border-radius: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-check {
+            background-color: #f97316;
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3);
+        }
+        .btn-check:hover {
+            background-color: #ea580c;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(249, 115, 22, 0.4);
+        }
+        .btn-reset {
+            background-color: #e5e7eb;
+            color: #4b5563;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .btn-reset:hover {
+            background-color: #d1d5db;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+        .feedback-box {
+            margin-top: 2rem;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+        }
+        .correct {
+            background-color: #dcfce7;
+            border: 1px solid #a3e6be;
+            color: #166534;
+        }
+        .incorrect {
+            background-color: #fee2e2;
+            border: 1px solid #fca5a5;
+            color: #991b1b;
+        }
+        .feedback-item {
+            margin-bottom: 0.5rem;
+        }
+        .explanation {
+            font-style: italic;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            color: #6b7280;
+        }
+        .inline-input {
+            width: 50px;
+            padding: 0.5rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            text-align: center;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .inline-input:focus {
+            outline: none;
+            border-color: #f97316;
+            box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+        }
+        .word-box {
+            background-color: #fef3e3;
+            border: 2px dashed #f97316;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 600;
+            color: #c2410c;
+            font-size: 1.25rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="text-orange-800 font-extrabold text-4xl mb-2">English with Mixlass</h1>
+            <h2 class="text-orange-500 font-extrabold text-2xl font-poppins">1A - Present simple be: I, you</h2>
+        </div>
+
+        <!-- Section 1: Complete with words in the box -->
+        <h3 class="section-title">1. Complete the conversation with the words in the box.</h3>
+        <div class="word-box">
+            am &nbsp; are (x2) &nbsp; I (x2) &nbsp; 'm &nbsp; not &nbsp; you
+        </div>
+        <form id="practice-form-1">
+            <div class="question" data-correct-answers="I'm, I am">
+                <p class="question-text">A: Hello, 1. <input type="text" name="q1" class="border rounded px-2 py-1 w-24 inline-block"> Sue.</p>
+            </div>
+            <div class="question" data-correct-answers="I'm, I am">
+                <p class="question-text">B: Hi, 2. <input type="text" name="q2" class="border rounded px-2 py-1 w-24 inline-block"> Tony.</p>
+            </div>
+            <div class="question" data-correct-answers="Are">
+                <p class="question-text">A: 3. <input type="text" name="q3" class="border rounded px-2 py-1 w-24 inline-block"> you from the USA?</p>
+            </div>
+            <div class="question" data-correct-answers="not">
+                <p class="question-text">B: No, I'm 4. <input type="text" name="q4" class="border rounded px-2 py-1 w-24 inline-block">.</p>
+            </div>
+            <div class="question" data-correct-answers="are">
+                <p class="question-text">A: Where 5. <input type="text" name="q5" class="border rounded px-2 py-1 w-24 inline-block"> you from?</p>
+            </div>
+            <div class="question" data-correct-answers="I'm, I am">
+                <p class="question-text">B: 6. <input type="text" name="q6" class="border rounded px-2 py-1 w-24 inline-block"> from Canada. And you? Are 7. <input type="text" name="q7" class="border rounded px-2 py-1 w-24 inline-block"> from Australia?</p>
+            </div>
+            <div class="question" data-correct-answers="am">
+                <p class="question-text">A: Yes, I 8. <input type="text" name="q8" class="border rounded px-2 py-1 w-24 inline-block">.</p>
+            </div>
+            <div class="question" data-correct-answers="I'm, I am">
+                <p class="question-text">B: Where in Australia? A: 9. <input type="text" name="q9" class="border rounded px-2 py-1 w-24 inline-block"> from Brisbane.</p>
+            </div>
+            <div class="question" data-correct-answers="you">
+                <p class="question-text">B: Nice to meet you. A: And 10. <input type="text" name="q10" class="border rounded px-2 py-1 w-24 inline-block">.</p>
+            </div>
+        </form>
+
+        <!-- Section 2: Change verbs to contractions -->
+        <h3 class="section-title">2. Change the verbs (am, are) to contractions ('m, 're).</h3>
+        <p class="mb-4 text-gray-700">Заполните пропуски сокращенными формами глаголов, чтобы исправить диалог.</p>
+        <form id="practice-form-2">
+            <!-- Dialogue 1 -->
+            <div class="question">
+                <p class="question-text font-bold">Dialogue 1:</p>
+                <p>A: Hi Gavin, how are you? <br>B: Hey Leah. I <input type="text" name="d1_1" class="inline-input" data-correct-answers="'m"> well, thanks. Where are you? <br>A: I <input type="text" name="d1_2" class="inline-input" data-correct-answers="'m"> in South Africa. <br>B: Really! You <input type="text" name="d1_3" class="inline-input" data-correct-answers="you're"> in South Africa! Where in South Africa? <br>A: I <input type="text" name="d1_4" class="inline-input" data-correct-answers="'m"> in Cape Town today and in Johannesburg tomorrow. Are you well? <br>B: Yes, I am. And you? <br>A: I <input type="text" name="d1_5" class="inline-input" data-correct-answers="'m"> very well, thank you.</p>
+            </div>
+            <!-- Dialogue 2 -->
+            <div class="question">
+                <p class="question-text font-bold">Dialogue 2:</p>
+                <p>A: Hello. Are you a teacher? <br>B: No, I <input type="text" name="d2_1" class="inline-input" data-correct-answers="'m not">. <br>A: OK, you <input type="text" name="d2_2" class="inline-input" data-correct-answers="you're"> a student, <br>B: Yes, I <input type="text" name="d2_3" class="inline-input" data-correct-answers="'m">. I <input type="text" name="d2_4" class="inline-input" data-correct-answers="'m"> Elif Buruk. <br>A: Where are you from, Elif? <br>B: I <input type="text" name="d2_5" class="inline-input" data-correct-answers="'m"> from Turkey. <br>A: OK. You <input type="text" name="d2_6" class="inline-input" data-correct-answers="you're"> in class A1.</p>
+            </div>
+        </form>
+
+        <div class="buttons-container">
+            <button onclick="checkAllAnswers()" class="btn btn-check">Проверить</button>
+            <button onclick="resetAll()" class="btn btn-reset">Сбросить</button>
+        </div>
+
+        <div id="results-container" class="mt-4"></div>
+    </div>
+
+    <script>
+        const correctAnswers1 = {
+            q1: ["i'm", "i am"],
+            q2: ["i'm", "i am"],
+            q3: ["are"],
+            q4: ["not"],
+            q5: ["are"],
+            q6: ["i'm", "i am"],
+            q7: ["you"],
+            q8: ["am"],
+            q9: ["i'm", "i am"],
+            q10: ["you"]
+        };
+        
+        const correctAnswers2 = {
+            d1_1: ["'m", "m"],
+            d1_2: ["'m", "m"],
+            d1_3: ["'re", "you're", "re", "youre"],
+            d1_4: ["'m", "m"],
+            d1_5: ["'m", "m"],
+            d2_1: ["'m not", "m not"],
+            d2_2: ["'re", "you're", "re", "youre"],
+            d2_3: ["'m", "m"],
+            d2_4: ["'m", "m"],
+            d2_5: ["'m", "m"],
+            d2_6: ["'re", "you're", "re", "youre"]
+        };
+
+        function checkAllAnswers() {
+            const resultsContainer = document.getElementById('results-container');
+            resultsContainer.innerHTML = '';
+            
+            checkSection1(resultsContainer);
+            checkSection2(resultsContainer);
+        }
+
+        function resetAll() {
+            document.getElementById('practice-form-1').reset();
+            document.getElementById('practice-form-2').reset();
+            document.getElementById('results-container').innerHTML = '';
+            document.querySelectorAll('input').forEach(input => {
+                input.style.borderColor = '';
+            });
+        }
+
+        function checkSection1(container) {
+            const form = document.getElementById('practice-form-1');
+            const questions = form.querySelectorAll('.question');
+            const feedbackBox = document.createElement('div');
+            feedbackBox.className = 'feedback-box';
+            feedbackBox.innerHTML = `<h4 class="font-bold text-lg mb-2">Результаты Задания 1</h4>`;
+
+            questions.forEach((q, index) => {
+                const input = q.querySelector('input');
+                const userAnswer = input.value.toLowerCase().trim().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"");
+                const correct = q.getAttribute('data-correct-answers').toLowerCase().split(',').map(a => a.trim().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,""));
+                
+                let isCorrect = correct.includes(userAnswer);
+
+                if (isCorrect) {
+                    feedbackBox.innerHTML += `<p class="feedback-item text-green-700">✅ Вопрос ${index + 1}: Правильно!</p>`;
+                    input.style.borderColor = '#16a34a';
+                } else {
+                    feedbackBox.innerHTML += `<p class="feedback-item text-red-700">❌ Вопрос ${index + 1}: Неправильно. Правильный(е) ответ(ы): <strong>${correct.join(' или ')}</strong>.</p>`;
+                    input.style.borderColor = '#dc2626';
+                }
+            });
+            container.appendChild(feedbackBox);
+        }
+
+        function checkSection2(container) {
+            const form = document.getElementById('practice-form-2');
+            const inputs = form.querySelectorAll('input');
+            const feedbackBox = document.createElement('div');
+            feedbackBox.className = 'feedback-box mt-4';
+            feedbackBox.innerHTML = `<h4 class="font-bold text-lg mb-2">Результаты Задания 2</h4>`;
+            
+            inputs.forEach((input, index) => {
+                const inputName = input.name;
+                const userAnswer = input.value.toLowerCase().trim().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"");
+                
+                const correct = correctAnswers2[inputName];
+                
+                let isCorrect = false;
+                if (correct) {
+                    isCorrect = correct.some(answer => userAnswer === answer.toLowerCase().trim().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,""));
+                }
+                
+                if (isCorrect) {
+                    feedbackBox.innerHTML += `<p class="feedback-item text-green-700">✅ Ответ ${index + 1}: Правильно!</p>`;
+                    input.style.borderColor = '#16a34a';
+                } else {
+                    const primaryCorrectAnswer = correct && correct[0] ? correct[0] : 'N/A';
+                    feedbackBox.innerHTML += `<p class="feedback-item text-red-700">❌ Ответ ${index + 1}: Неправильно. Правильный(е) ответ(ы): <strong>${correct.join(' или ')}</strong>.</p>`;
+                    input.style.borderColor = '#dc2626';
+                }
+            });
+            container.appendChild(feedbackBox);
+        }
+    </script>
+</body>
+</html>
